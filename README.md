@@ -69,6 +69,6 @@ docs/              plan, architecture and the images above
 
 **Status:** v0.11, for one phone paired with one PC. A round of polish comes next. The design is in [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) and the progress in [docs/PLAN.md](docs/PLAN.md).
 
-## Credits
+## Licence and credits
 
-The typeface is [Inter](app/assets/fonts/OFL.txt), under the SIL Open Font License. The animations are the app's own screens, rendered from its code with made-up content.
+The code is under the [MIT licence](LICENSE). The typeface is [Inter](app/assets/fonts/OFL.txt), under the SIL Open Font License. The animations are the app's own screens, rendered from its code with made-up content.
